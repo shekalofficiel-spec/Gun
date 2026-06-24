@@ -1,0 +1,89 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  BRAND PROFILE  —  your recommendations & workflow defaults
+#  Edit this once. Every /promo-video run reads it so you never re-explain yourself.
+#  Anything here can still be overridden per-run in your message to Claude.
+# ─────────────────────────────────────────────────────────────────────────────
+
+brand:
+  name: "My Brand"            # used in captions / CTA when relevant
+  tagline: ""                 # optional default sign-off line
+  website: ""                 # shown in the final CTA card if set
+
+# ── Format ───────────────────────────────────────────────────────────────────
+format:
+  aspect: "9:16"              # 9:16 (Reels/TikTok/Shorts) | 1:1 (feed) | 16:9 (YouTube/web)
+  resolution: "1080p"         # 480p | 720p | 1080p  (Seedance also: 4k)
+  fps: 30
+  target_length_sec: 20       # total promo length the storyboard aims for
+  scene_length_sec: [4, 8]    # min/max per clip (model hard limit is 4–15)
+
+# ── Look & feel (drives the visual prompts → this is where "realistic" comes from)
+look:
+  style: "premium, photorealistic, cinematic commercial"
+  lighting: "soft natural key light, gentle rim light, shallow depth of field"
+  palette: ["#0E0E10", "#F5F5F7", "#E8B04B"]   # mood colors; tweak to your brand
+  camera: "smooth slow push-in and subtle parallax, 35mm look"
+  mood: "aspirational, clean, confident"
+  avoid: "text artifacts, distorted hands, plasticky CGI, watermark"
+
+# ── Cast (character bible) — generated FIRST with Soul Cast, reused every scene ─
+# Each character gets one locked reference image so they look identical across scenes.
+# Reference them in scene prompts by name, e.g. "Adam in Location 1".
+# Leave the list empty for product-only promos with no recurring person.
+cast:
+  - name: "Adam"
+    prompt: "late-20s male, athletic build, short dark curls, light stubble, charcoal
+             hoodie with a steel watch, warm confident expression; 35mm portrait,
+             soft key light, shallow depth of field, photorealistic"
+    # photo: ""   # optional: path/URL to a real photo to use as the identity instead
+
+# ── Locations (location bible) — generated FIRST with Soul Location, reused ─────
+# Optional: pre-define recurring sets. Claude also derives locations from the script.
+locations:
+  - name: "Location 1 — Sunlit loft"
+    prompt: "open-plan loft, oak floors, huge windows with morning light, plants,
+             warm minimalist interior; wide cinematic shot, 35mm, photorealistic"
+
+# ── Image / reference models ───────────────────────────────────────────────────
+references:
+  character_model: "soul_cast"      # consistent cinematic character identity
+  location_model: "soul_location"   # environment / location generation
+
+# ── Video model ──────────────────────────────────────────────────────────────
+video:
+  model: "seedance_2_0"             # reference-driven, consistent identity (the method)
+  mode: "std"                       # std = quality (1080p/4k) | fast = cheaper (480/720)
+  generate_native_audio: false      # we add our own VO + music, so keep false
+
+# ── Voiceover (ElevenLabs TTS via Higgsfield) ────────────────────────────────
+# Browse/preview more with the list_voices tool. A few good presets:
+#   Sterling (male, confident)   dc382508-c8bd-443c-8cb2-46e57b8d2e6f
+#   Roman    (male, warm)        7e63ac18-5fcd-4aba-8078-a86d4e11c127
+#   Maya     (female, bright)    b0f766b7-8703-4bd1-b973-f857c36837b6
+#   Quinn    (female, friendly)  80914268-dfae-4f76-8306-36f2d55f58f8
+voice:
+  engine: "text2speech_v2_elevenlabs"
+  type: "preset"
+  id: "dc382508-c8bd-443c-8cb2-46e57b8d2e6f"   # Sterling — confident male ad read
+  pace: "energetic but clear"
+
+# ── Music ────────────────────────────────────────────────────────────────────
+music:
+  enabled: true
+  mood: "uplifting modern electronic, light percussion, motivational, no vocals"
+  volume: 0.18        # 0–1, sits under the voiceover
+  duck: true          # auto-lower music when the voice is speaking
+
+# ── Captions / on-screen text ────────────────────────────────────────────────
+captions:
+  enabled: true
+  font_size: 56
+  color: "white"
+  box: true           # semi-transparent backing box for readability
+  position: "bottom"  # top | center | bottom
+
+# ── Delivery ─────────────────────────────────────────────────────────────────
+delivery:
+  confirm_before_generating: true   # show storyboard + cost, wait for 👍
+  virality_check: true              # run virality_predictor on the final video
+  cta: "Learn more →"               # default closing call-to-action text

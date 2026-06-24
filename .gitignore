@@ -1,0 +1,21 @@
+# Generated media — keep the repo light, regenerate from scripts
+output/**
+!output/.gitkeep
+
+# media file types anywhere (in case of stray downloads)
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.glb
+!.claude/**/*.png   # allow any committed skill assets if added later
+
+# python / os cruft
+__pycache__/
+*.pyc
+.DS_Store
+.env

@@ -37,6 +37,23 @@
 | 29 | Kaizen Asset Management | +971 58 877 5566 | https://wa.me/971588775566 | kaizenams.com |
 | 30 | Unique Properties | +971 4 455 5888 | https://wa.me/97144555888 | uniqueproperties.ae |
 
+## Lot 2 — Agences supplémentaires (cibles contenu vidéo IA)
+
+> Agences très actives en annonces/réseaux à Dubaï — bons prospects pour du contenu vidéo IA.
+
+| # | Agence | Téléphone / WhatsApp | Lien WhatsApp | Site web |
+|---|--------|----------------------|---------------|----------|
+| 31 | Sky View Real Estate | +971 4 437 0431 | https://wa.me/97144370431 | skyviewdubai.com |
+| 32 | Strada (Real Estate Brokerage) | +971 4 665 8001 | https://wa.me/97146658001 | stradauae.com |
+| 33 | Union Square House | +971 4 386 4400 | https://wa.me/97143864400 | ushre.com |
+| 34 | Edwards & Towers | +971 4 399 5787 | https://wa.me/97143995787 | edwardsandtowers.com |
+| 35 | Patriot Real Estate | +971 4 368 2287 | https://wa.me/97143682287 | patriot.ae |
+| 36 | Sandcastle Properties | +971 54 456 5654 | https://wa.me/971544565654 | sandcastle.ae |
+| 37 | Indus Real Estate | +971 4 351 9995 | https://wa.me/97143519995 | indusre.com |
+| 38 | Range International Property | +971 50 633 7953 | https://wa.me/971506337953 | range.ae |
+| 39 | Capri Realty Real Estate | +971 50 474 9469 | https://wa.me/971504749469 | capriuae.com |
+| 40 | PSI Real Estate (Dubai branches) | +971 2 205 2999 | https://wa.me/97122052999 | psinv.net |
+
 ## Notes
 
 - **Format des liens** : `https://wa.me/<indicatif+numéro sans + ni espaces>` ouvre directement une conversation WhatsApp.
